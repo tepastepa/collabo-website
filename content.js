@@ -324,7 +324,7 @@ export const gradely = {
       href: "/functionalities",
     },
     {
-      label: "Порядок определения стоимости использования",
+      label: "Стоимость Gradely",
       href: "/price",
     },
     { label: "Техническое описание ПО", href: "/technical-description" },
