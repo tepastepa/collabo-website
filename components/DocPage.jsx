@@ -90,6 +90,12 @@ export default function DocPage({
                 note={section.note}
               />
 
+              {section.cta && (
+                <a href={section.cta.href} className="btn mt-6">
+                  {section.cta.label}
+                </a>
+              )}
+
               {section.subsections &&
                 section.subsections.map((sub) => (
                   <div key={sub.heading} className="mt-7">
@@ -104,6 +110,12 @@ export default function DocPage({
                 ))}
             </section>
           ))}
+
+        {doc.footnote && (
+          <p className="mt-12 t-label text-[var(--color-muted)]">
+            {doc.footnote}
+          </p>
+        )}
       </article>
     </PageShell>
   );
